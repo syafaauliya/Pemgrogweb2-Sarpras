@@ -1,0 +1,554 @@
+﻿<!DOCTYPE html><html class="dark" lang="en" style=""><head><meta charset="utf-8"><meta content="width=device-width, initial-scale=1.0" name="viewport"><link href="https://fonts.googleapis.com" rel="preconnect"><link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&amp;family=Plus+Jakarta+Sans:wght@600;700&amp;display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"><style>@layer base{html,body{margin:0;padding:0;}body{overscroll-behavior:none;}main>:first-child{margin-top:0!important;}main>:last-child{margin-bottom:0!important;}}::-webkit-scrollbar{display:none;}</style><script src="https://cdn.tailwindcss.com"></script><script id="tailwind-config">tailwind.config={darkMode:"class",theme:{extend:{colors:{"error":"#ffb4ab","on-primary-container":"#00285d","outline":"#8c909f","surface-bright":"#343948","surface":"#0e1321","secondary":"#d0bcff","on-surface":"#dee2f6","on-tertiary-fixed":"#002113","on-primary-fixed":"#001a42","on-primary-fixed-variant":"#004395","inverse-primary":"#005ac2","surface-dim":"#0e1321","tertiary":"#4edea3","surface-container-lowest":"#090e1c","inverse-surface":"#dee2f6","on-tertiary-fixed-variant":"#005236","inverse-on-surface":"#2b303f","primary":"#adc6ff","on-secondary-fixed-variant":"#5516be","on-secondary-container":"#c4abff","error-container":"#93000a","surface-container":"#1a1f2e","surface-container-high":"#252a39","on-tertiary-container":"#00311f","on-error":"#690005","primary-container":"#4d8eff","tertiary-fixed":"#6ffbbe","on-primary":"#002e6a","secondary-container":"#571bc1","surface-variant":"#303444","on-background":"#dee2f6","tertiary-container":"#00a572","on-secondary":"#3c0091","surface-container-low":"#161b2a","background":"#0e1321","on-error-container":"#ffdad6","primary-fixed-dim":"#adc6ff","surface-container-highest":"#303444","on-tertiary":"#003824","secondary-fixed-dim":"#d0bcff","surface-tint":"#adc6ff","on-surface-variant":"#c2c6d6","secondary-fixed":"#e9ddff","tertiary-fixed-dim":"#4edea3","on-secondary-fixed":"#23005c","outline-variant":"#424754","primary-fixed":"#d8e2ff"},borderRadius:{"DEFAULT":"0.25rem","lg":"0.5rem","xl":"0.75rem","full":"9999px"},spacing:{"space-sm":"0.5rem","space-md":"1rem","space-xl":"2.5rem","space-lg":"1.5rem","gutter-sm":"0.75rem","space-xs":"0.25rem","gutter":"1.5rem","margin-sm":"1rem","margin":"2rem"},fontFamily:{"body-lg":["Inter"],"label-lg":["Inter"],"body-sm":["Inter"],"display-lg-mobile":["Plus Jakarta Sans"],"label-md":["Inter"],"headline-sm":["Plus Jakarta Sans"],"headline-lg-mobile":["Plus Jakarta Sans"],"label-sm":["Inter"],"body-md":["Inter"],"headline-lg":["Plus Jakarta Sans"],"headline-md":["Plus Jakarta Sans"],"display-lg":["Plus Jakarta Sans"]},fontSize:{"body-lg":["1rem",{"lineHeight":"1.6","letterSpacing":"0em","fontWeight":"400"}],"label-lg":["0.875rem",{"lineHeight":"1.25","letterSpacing":"0.01em","fontWeight":"600"}],"body-sm":["0.75rem",{"lineHeight":"1.45","letterSpacing":"0.01em","fontWeight":"400"}],"display-lg-mobile":["2rem",{"lineHeight":"1.2","letterSpacing":"-0.02em","fontWeight":"700"}],"label-md":["0.75rem",{"lineHeight":"1.2","letterSpacing":"0.025em","fontWeight":"500"}],"headline-sm":["1.125rem",{"lineHeight":"1.4","letterSpacing":"-0.005em","fontWeight":"600"}],"headline-lg-mobile":["1.5rem",{"lineHeight":"1.3","letterSpacing":"-0.015em","fontWeight":"600"}],"label-sm":["0.6875rem",{"lineHeight":"1.15","letterSpacing":"0.05em","fontWeight":"600"}],"body-md":["0.875rem",{"lineHeight":"1.5","letterSpacing":"0em","fontWeight":"400"}],"headline-lg":["2rem",{"lineHeight":"1.25","letterSpacing":"-0.02em","fontWeight":"600"}],"headline-md":["1.25rem",{"lineHeight":"1.35","letterSpacing":"-0.01em","fontWeight":"600"}],"display-lg":["3rem",{"lineHeight":"1.15","letterSpacing":"-0.025em","fontWeight":"700"}]}}}};</script></head><body class="bg-background font-body-md text-on-surface min-h-screen relative overflow-x-hidden selection:bg-primary-container selection:text-on-primary-container"><div class="fixed inset-0 pointer-events-none z-0 overflow-hidden"><div class="absolute top-[-10%] left-[-10%] w-[50rem] h-[50rem] rounded-full bg-primary/10 blur-[140px]"></div><div class="absolute top-[30%] right-[-15%] w-[45rem] h-[45rem] rounded-full bg-secondary-container/20 blur-[150px]"></div><div class="absolute bottom-[-10%] left-[20%] w-[40rem] h-[40rem] rounded-full bg-tertiary-container/15 blur-[130px]"></div></div><aside class="fixed left-0 top-0 h-screen w-64 z-50 flex flex-col bg-surface-container-low/75 backdrop-blur-2xl shadow-[0_8px_32px_0_rgba(0,0,0,0.37)]"><div class="p-space-lg flex flex-col gap-space-sm"><div class="flex items-center gap-space-sm"><div class="flex flex-col"><span class="font-headline-sm text-headline-sm text-on-surface tracking-tight leading-none">AssetFlow</span><span class="font-label-sm text-label-sm text-primary uppercase tracking-widest mt-1">Management</span></div></div><div class="mt-space-xs px-space-sm py-1 rounded bg-surface-container-highest/60 backdrop-blur-md"><p class="font-label-sm text-label-sm text-on-surface-variant truncate">SMK Setia Gama</p><p class="font-label-sm text-label-sm text-outline truncate text-[10px]">Academic Asset Portal</p></div></div><nav class="flex-1 px-space-md py-space-xs flex flex-col gap-space-xs overflow-y-auto" data-active-classes="bg-primary-container text-on-primary-container shadow-[0_0_18px_rgba(77,142,255,0.4)] font-semibold"><a aria-current="page" class="flex items-center gap-space-md px-space-md py-space-sm rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 group" data-path="dashboard" href="#"><span class="material-symbols-outlined text-[20px] transition-transform duration-200 group-hover:scale-110">dashboard</span><span class="">Dashboard</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-xl font-label-lg text-label-lg bg-primary-container text-on-primary-container shadow-[0_0_18px_rgba(77,142,255,0.4)] font-semibold transition-all duration-200 group" data-path="data-aset" href="#"><span class="material-symbols-outlined text-[20px] transition-transform duration-200 group-hover:scale-110">inventory_2</span><span class="">Data Aset</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 group" data-path="kategori" href="#"><span class="material-symbols-outlined text-[20px] transition-transform duration-200 group-hover:scale-110">category</span><span class="">Kategori</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 group" data-path="lokasi" href="#"><span class="material-symbols-outlined text-[20px] transition-transform duration-200 group-hover:scale-110">location_on</span><span class="">Lokasi</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 group" data-path="laporan-aset" href="#"><span class="material-symbols-outlined text-[20px] transition-transform duration-200 group-hover:scale-110">summarize</span><span class="">Laporan Aset</span></a><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 group" data-path="pengaturan" href="#"><span class="material-symbols-outlined text-[20px] transition-transform duration-200 group-hover:scale-110">settings</span><span class="">Pengaturan</span></a></nav><div class="p-space-md flex flex-col gap-space-sm"><div class="p-space-sm rounded-xl bg-surface-container-high/60 backdrop-blur-md shadow-inner"><div class="flex items-center justify-between mb-space-xs"><span class="font-label-sm text-label-sm text-outline">Sync DB</span><span class="flex items-center gap-1 font-label-sm text-label-sm text-tertiary"><span class="w-1.5 h-1.5 rounded-full bg-tertiary animate-pulse"></span>Aktif</span></div><div class="w-full bg-surface-container-lowest h-1.5 rounded-full overflow-hidden mb-1.5"><div class="bg-primary h-full rounded-full w-[64%]"></div></div><div class="flex justify-between items-center font-label-sm text-label-sm text-outline"><span class="text-[10px]">Kapasitas: 64%</span><span class="text-[10px] text-primary">99.8% Uptime</span></div></div><a class="flex items-center gap-space-md px-space-md py-space-sm rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-error-container/20 hover:text-error transition-all duration-200" data-path="logout" href="#"><span class="material-symbols-outlined text-[20px]">logout</span><span class="">Keluar Sistem</span></a></div></aside><div class="pl-64 flex flex-col min-h-screen relative z-10"><header class="fixed top-0 left-64 right-0 h-16 bg-surface/70 backdrop-blur-xl shadow-[0_1px_8px_rgba(0,0,0,0.04)] z-40 flex items-center justify-between px-margin"><div class="flex items-center gap-space-md w-full max-w-md"><div class="relative w-full flex items-center"><span class="material-symbols-outlined absolute left-3 text-outline text-[18px] pointer-events-none">search</span><input class="w-full pl-9 pr-12 py-space-xs rounded-xl bg-surface-container-lowest/60 backdrop-blur-md text-on-surface font-body-sm text-body-sm placeholder:text-outline focus:outline-none focus:ring-1 focus:ring-primary shadow-inner" placeholder="Cari aset (nama, kode SN, lokasi)..." type="text"><div class="absolute right-2.5 px-1.5 py-0.5 rounded bg-surface-container-high/80 font-label-sm text-label-sm text-outline pointer-events-none text-[10px]">âŒ˜K</div></div></div><div class="flex items-center gap-space-md"><div class="hidden lg:flex items-center gap-2 px-space-sm py-1 rounded-full bg-surface-container-high/60 backdrop-blur-md"><span class="w-2 h-2 rounded-full bg-tertiary animate-pulse"></span><span class="font-label-sm text-label-sm text-on-surface-variant">Semester Genap 2024/2025</span></div><button class="relative w-9 h-9 flex items-center justify-center rounded-xl bg-surface-container-high/60 backdrop-blur-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-highest transition-all duration-200"><span class="material-symbols-outlined text-[20px]">notifications</span><span class="absolute top-1.5 right-1.5 w-2 h-2 bg-error rounded-full shadow-[0_0_8px_rgba(255,180,171,0.8)]"></span></button><button class="w-9 h-9 flex items-center justify-center rounded-xl bg-surface-container-high/60 backdrop-blur-md text-on-surface-variant hover:text-on-surface hover:bg-surface-container-highest transition-all duration-200"><span class="material-symbols-outlined text-[20px]">help_outline</span></button><div class="flex items-center gap-space-sm pl-space-sm"><img alt="Profile" class="w-8 h-8 rounded-full object-cover shadow-[0_0_12px_rgba(173,198,255,0.3)]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAoPng42LB3J2npcA_4klrAMOY6VnN8f7FHyTjgcaw6lTOnckr4KB5mD4v0H18uu1p6qX3Cn06AHS5QklRcri1w9meTdI_Ph6JrmzeiCVzdZQVM0Vnb9tctgfg8_cfZGUP90Wvz8QnVDlInBGEnXAD1QqFo9gYmuPIT35kVewVK8dJB117TSBR2vo_VcIUxJJs3GexySyvwECe3pCeIMiw-eEDjtw4nA8pU-T7oCt2lKowy2OAIeIcKXxCrC6jg1oTdnyLyw9ptfCeVVg"><div class="hidden md:flex flex-col text-left"><span class="font-label-md text-label-md text-on-surface font-semibold leading-tight">Syafa Auliya Putri</span><span class="font-label-sm text-label-sm text-outline leading-tight text-[10px]">Staff Administrasi</span></div><span class="material-symbols-outlined text-outline text-[18px]">expand_more</span></div></div></header><main class="w-full pt-16 px-margin pb-margin flex-1"><div class="flex flex-col w-full">
+<!-- Active Navigation Sync Script -->
+<script>
+    (function updateActiveNav() {
+      const navLinks = document.querySelectorAll('aside nav a');
+      navLinks.forEach(link => {
+        if (link.getAttribute('data-path') === 'data-aset') {
+          link.className = "flex items-center gap-space-md px-space-md py-space-sm rounded-xl font-label-lg text-label-lg bg-primary-container text-on-primary-container shadow-[0_0_18px_rgba(77,142,255,0.4)] font-semibold transition-all duration-200 group";
+        } else {
+          link.className = "flex items-center gap-space-md px-space-md py-space-sm rounded-xl font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-high hover:text-on-surface transition-all duration-200 group";
+        }
+      });
+    })();
+  </script>
+<!-- Top Breadcrumb & Quick Exit -->
+<div class="flex flex-wrap items-center justify-between gap-space-md mb-space-lg">
+<div class="flex items-center gap-2 font-label-md text-label-md text-on-surface-variant">
+<span class="hover:text-primary transition-colors cursor-pointer">Portal Sarpras</span>
+<span class="material-symbols-outlined text-[14px] text-outline">chevron_right</span>
+<span class="hover:text-primary transition-colors cursor-pointer">Inventarisasi</span>
+<span class="material-symbols-outlined text-[14px] text-outline">chevron_right</span>
+<a class="hover:text-primary transition-colors" data-path="data-aset" href="#">Data Aset</a>
+<span class="material-symbols-outlined text-[14px] text-outline">chevron_right</span>
+<span class="text-primary font-semibold">Tambah Aset Baru</span>
+</div>
+<a class="inline-flex items-center gap-2 px-space-md py-1.5 rounded-xl bg-surface-container-high/60 backdrop-blur-xl text-on-surface font-label-md text-label-md shadow-sm hover:bg-surface-container-highest transition-all group" data-path="data-aset" href="#">
+<span class="material-symbols-outlined text-[18px] text-primary transition-transform group-hover:-translate-x-1">arrow_back</span>
+<span class="">Kembali ke Data Aset</span>
+</a>
+</div>
+<!-- Header Banner -->
+<div class="relative overflow-hidden rounded-2xl bg-surface-container-low/70 backdrop-blur-2xl p-space-lg shadow-xl mb-space-xl">
+<div class="absolute -right-16 -top-16 w-64 h-64 rounded-full bg-primary/10 blur-3xl pointer-events-none"></div>
+<div class="flex flex-col lg:flex-row lg:items-center justify-between gap-space-md relative z-10">
+<div class="flex flex-col gap-1 max-w-3xl">
+<div class="flex items-center gap-space-sm mb-1">
+<span class="px-2 py-0.5 rounded-md bg-primary/20 text-primary font-label-sm text-label-sm uppercase tracking-wider font-semibold">Modul Inventarisasi Digital</span>
+<span class="text-outline text-label-sm">â€¢</span>
+<span class="font-label-sm text-label-sm text-outline">SKU Ledger 2025</span>
+</div>
+<h1 class="font-headline-lg text-headline-lg text-on-surface tracking-tight">Tambah Aset Baru</h1>
+<p class="font-body-md text-body-md text-on-surface-variant">
+          Daftarkan sarana dan prasarana sekolah baru ke dalam sistem inventarisasi digital AssetFlow secara terdata dan terverifikasi.
+        </p>
+</div>
+<div class="flex items-center gap-3">
+<div class="px-space-md py-space-sm rounded-xl bg-surface-container-highest/60 backdrop-blur-md shadow-inner flex items-center gap-space-sm">
+<span class="w-2.5 h-2.5 rounded-full bg-tertiary animate-pulse shadow-[0_0_8px_rgba(78,222,163,0.8)]"></span>
+<div class="flex flex-col">
+<span class="font-label-sm text-label-sm text-on-surface font-semibold leading-tight">Formulir Registrasi Aset</span>
+<span class="font-label-sm text-label-sm text-outline leading-tight text-[10px]">v2.4 Ready â€¢ Auto-Sync On</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+<!-- Form Grid (60 / 40 Split) -->
+<form class="grid grid-cols-1 lg:grid-cols-12 gap-space-lg pb-24" id="add-asset-form" onsubmit="event.preventDefault();">
+<!-- LEFT COLUMN: Primary Specs & Procurement Details (~60%) -->
+<div class="lg:col-span-7 flex flex-col gap-space-lg">
+<!-- CARD 1: Informasi Utama Aset -->
+<div class="rounded-2xl bg-surface-container-low/75 backdrop-blur-2xl p-space-lg shadow-xl flex flex-col gap-space-lg">
+<div class="flex items-center justify-between pb-space-sm">
+<div class="flex items-center gap-space-sm">
+<span class="p-2 rounded-xl bg-primary/10 text-primary material-symbols-outlined text-[20px]">inventory_2</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Informasi Utama Aset</h2>
+<p class="font-label-sm text-label-sm text-outline">Identitas fundamental dan katalogisasi barang</p>
+</div>
+</div>
+<span class="font-label-sm text-label-sm px-2 py-0.5 rounded-full bg-surface-container-high text-primary">Wajib Diisi</span>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Kode Aset -->
+<div class="md:col-span-2 flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium flex items-center justify-between">
+<span class="">Kode Registrasi Aset <span class="text-error">*</span></span>
+<span class="font-label-sm text-label-sm text-outline">Format: AST-[KAT]-[THN]-[SEQ]</span>
+</label>
+<div class="flex gap-2">
+<div class="relative flex-1">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[20px]">qr_code_2</span>
+<input class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-surface-container-lowest/80 text-primary font-mono text-label-lg tracking-wide focus:outline-none focus:ring-1 focus:ring-primary shadow-inner" id="asset-code-input" placeholder="AST-XXX-XXXX-XXX" type="text" value="AST-ELK-2025-001">
+</div>
+<button class="px-space-md py-2.5 rounded-xl bg-surface-container-high/90 hover:bg-surface-container-highest text-on-surface font-label-md text-label-md flex items-center gap-1.5 shadow-sm transition-all active:scale-95" onclick="generateNewAssetCode()" type="button">
+<span class="material-symbols-outlined text-primary text-[18px]">auto_awesome</span>
+<span class="">Auto-Generate</span>
+</button>
+</div>
+</div>
+<!-- Nama Aset -->
+<div class="md:col-span-2 flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium">Nama Perangkat / Aset <span class="text-error">*</span></label>
+<input class="w-full px-4 py-2.5 rounded-xl bg-surface-container-lowest/80 text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none focus:ring-1 focus:ring-primary shadow-inner" id="asset-name-input" oninput="updateCardPreview()" placeholder="Contoh: Laptop Lenovo ThinkBook 14 G6 IRL" type="text" value="Laptop Lenovo ThinkBook 14 G6">
+</div>
+<!-- Kategori -->
+<div class="md:col-span-2 flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium">Klasifikasi Kategori <span class="text-error">*</span></label>
+<div class="relative">
+<select class="w-full px-4 py-2.5 rounded-xl bg-surface-container-lowest/80 text-on-surface font-body-md text-body-md focus:outline-none focus:ring-1 focus:ring-primary shadow-inner appearance-none cursor-pointer" id="asset-category-select" onchange="updateCardPreview()">
+<option selected="" value="Komputer &amp; PC">Komputer, Laptop &amp; PC Lab</option>
+<option value="Jaringan &amp; Server">Jaringan, Switch &amp; Infrastruktur Server</option>
+<option value="Audio Visual &amp; Proyektor">Audio Visual, Proyektor &amp; Smart Board</option>
+<option value="Tata Udara (AC)">Tata Udara (Air Conditioner &amp; Exhaust)</option>
+<option value="Cetak &amp; Pindai">Perangkat Cetak, Printer &amp; Scanner Dokumen</option>
+<option value="Meubelair / Furnitur Lab">Meubelair, Kursi Ergonomis &amp; Meja Komputer</option>
+<option value="Alat Praktik Vokasi">Peralatan Praktikum Sains &amp; Vokasi Teknik</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[20px]">expand_more</span>
+</div>
+</div>
+<!-- Brand & Model -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium">Merek / Pabrikan <span class="text-error">*</span></label>
+<input class="w-full px-4 py-2.5 rounded-xl bg-surface-container-lowest/80 text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none focus:ring-1 focus:ring-primary shadow-inner" placeholder="Contoh: Lenovo / Dell / HP" type="text" value="Lenovo">
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium">Model / Tipe Seri <span class="text-error">*</span></label>
+<input class="w-full px-4 py-2.5 rounded-xl bg-surface-container-lowest/80 text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none focus:ring-1 focus:ring-primary shadow-inner" placeholder="Contoh: ThinkBook 14 G6 - Core i7" type="text" value="ThinkBook 14 G6 IRL">
+</div>
+<!-- Serial Number -->
+<div class="md:col-span-2 flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium flex items-center justify-between">
+<span class="">Nomor Seri Pabrik (Serial Number / SN)</span>
+<span class="font-label-sm text-label-sm text-tertiary flex items-center gap-1">
+<span class="material-symbols-outlined text-[14px]">verified</span> Terverifikasi Unik
+              </span>
+</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[18px]">barcode</span>
+<input class="w-full pl-10 pr-24 py-2.5 rounded-xl bg-surface-container-lowest/80 font-mono text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:ring-1 focus:ring-primary shadow-inner" type="text" value="LR-0992384-TB24">
+<button class="absolute right-2 top-1/2 -translate-y-1/2 px-2.5 py-1 rounded-lg bg-surface-container-high text-primary hover:bg-surface-container-highest font-label-sm text-label-sm flex items-center gap-1 transition-colors" type="button">
+<span class="material-symbols-outlined text-[16px]">qr_code_scanner</span>
+<span class="">Pindai</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+<!-- CARD 2: Penempatan & Riwayat Pengadaan -->
+<div class="rounded-2xl bg-surface-container-low/75 backdrop-blur-2xl p-space-lg shadow-xl flex flex-col gap-space-lg">
+<div class="flex items-center gap-space-sm pb-space-sm">
+<span class="p-2 rounded-xl bg-tertiary-container/30 text-tertiary material-symbols-outlined text-[20px]">account_balance</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Penempatan &amp; Riwayat Pengadaan</h2>
+<p class="font-label-sm text-label-sm text-outline">Distribusi ruang, penanggung jawab, dan data finansial aset</p>
+</div>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-space-md">
+<!-- Lokasi Ruangan -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium">Lokasi Gedung &amp; Ruang <span class="text-error">*</span></label>
+<div class="relative">
+<select class="w-full px-4 py-2.5 rounded-xl bg-surface-container-lowest/80 text-on-surface font-body-md text-body-md focus:outline-none focus:ring-1 focus:ring-primary shadow-inner appearance-none cursor-pointer" id="asset-location-select" onchange="updateCardPreview()">
+<option selected="" value="Lab Komputer 1 (Gd. B Lt. 2)">Lab Komputer 1 (Gd. B Lt. 2)</option>
+<option value="Ruang NOC Server Utama">Ruang NOC Server Utama (Gd. A Lt. 1)</option>
+<option value="Ruang Guru Multimedia">Ruang Guru Multimedia (Gd. C Lt. 2)</option>
+<option value="Lab Bahasa Terpadu">Lab Bahasa (Gd. C Lt. 1)</option>
+<option value="Kelas X RPL 1">Kelas X RPL 1 (Gd. D Lt. 1)</option>
+<option value="Ruang Tata Usaha">Ruang Tata Usaha &amp; Kepala Sekolah</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[20px]">pin_drop</span>
+</div>
+</div>
+<!-- Penanggung Jawab PIC -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium">Penanggung Jawab (PIC Ruangan) <span class="text-error">*</span></label>
+<div class="relative">
+<select class="w-full px-4 py-2.5 rounded-xl bg-surface-container-lowest/80 text-on-surface font-body-md text-body-md focus:outline-none focus:ring-1 focus:ring-primary shadow-inner appearance-none cursor-pointer">
+<option selected="" value="budi">Budi Santoso, S.Kom (Kepala Lab Komputer)</option>
+<option value="siti">Siti Rahma, S.Pd (Waka Sarpras)</option>
+<option value="ahmad">Ahmad Fauzi, M.T (Teknisi Jaringan)</option>
+<option value="dewi">Dewi Anggraini, S.Kom (Staff Inventaris)</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[20px]">person</span>
+</div>
+</div>
+<!-- Tanggal Pengadaan -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium">Tanggal Perolehan / Pengadaan</label>
+<div class="relative">
+<input class="w-full px-4 py-2.5 rounded-xl bg-surface-container-lowest/80 text-on-surface font-body-md text-body-md focus:outline-none focus:ring-1 focus:ring-primary shadow-inner" type="date" value="2025-02-18">
+</div>
+</div>
+<!-- Sumber Dana -->
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium">Sumber Dana / Anggaran</label>
+<div class="relative">
+<select class="w-full px-4 py-2.5 rounded-xl bg-surface-container-lowest/80 text-on-surface font-body-md text-body-md focus:outline-none focus:ring-1 focus:ring-primary shadow-inner appearance-none cursor-pointer">
+<option selected="" value="BOS Reguler">BOS Reguler TA 2024/2025</option>
+<option value="DAK Fisik">Hibah DAK Fisik Kemendikbud</option>
+<option value="Komite Sekolah">Dana Sumbangan Komite Sekolah</option>
+<option value="Yayasan / Donasi">Bantuan Kemitraan DUDI / Industri</option>
+</select>
+<span class="material-symbols-outlined absolute right-3 top-1/2 -translate-y-1/2 text-outline pointer-events-none text-[20px]">attach_money</span>
+</div>
+</div>
+<!-- Nilai Perolehan -->
+<div class="md:col-span-2 flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium flex items-center justify-between">
+<span class="">Nilai Buku / Harga Perolehan Satuan</span>
+<span class="font-label-sm text-label-sm text-outline">Disesuaikan dengan faktur resmi</span>
+</label>
+<div class="relative">
+<span class="absolute left-4 top-1/2 -translate-y-1/2 font-label-md text-label-md text-primary font-bold">Rp</span>
+<input class="w-full pl-12 pr-4 py-2.5 rounded-xl bg-surface-container-lowest/80 text-on-surface font-body-md text-body-md focus:outline-none focus:ring-1 focus:ring-primary shadow-inner" placeholder="0" type="text" value="14.500.000">
+</div>
+</div>
+</div>
+</div>
+<!-- CARD 3: Deskripsi & Spesifikasi Tambahan -->
+<div class="rounded-2xl bg-surface-container-low/75 backdrop-blur-2xl p-space-lg shadow-xl flex flex-col gap-space-md">
+<div class="flex items-center gap-space-sm">
+<span class="p-2 rounded-xl bg-secondary-container/30 text-secondary material-symbols-outlined text-[20px]">description</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Spesifikasi Teknis &amp; Catatan</h2>
+<p class="font-label-sm text-label-sm text-outline">Rincian komponen, aksesoris bawaan, dan catatan kelengkapan</p>
+</div>
+</div>
+<div class="flex flex-col gap-1.5">
+<textarea class="w-full p-4 rounded-xl bg-surface-container-lowest/80 text-on-surface font-body-md text-body-md placeholder:text-outline focus:outline-none focus:ring-1 focus:ring-primary shadow-inner" placeholder="Contoh spesifikasi: Intel Core i7-1355U, 16GB DDR5 5200MHz, 512GB NVMe SSD, Layar 14 inch WUXGA IPS, Charger Type-C 65W Original, Termasuk Tas Backpack Lenovo." rows="4">Intel Core i7-1355U, RAM 16GB DDR5 Dual Channel, 512GB M.2 PCIe Gen4 NVMe, Layar 14" WUXGA IPS Anti-Glare. Termasuk Charger Adaptor Original USB-C 65W, Mouse Wireless Lenovo, Tas Ransel Laptop bawaan.</textarea>
+<div class="flex justify-between items-center text-[11px] text-outline px-1">
+<span class="">Gunakan pemisah koma untuk kemudahan pencarian indeks sistem.</span>
+<span class="">184 karakter</span>
+</div>
+</div>
+</div>
+</div>
+<!-- RIGHT COLUMN: Status, Condition, QR & Media (~40%) -->
+<div class="lg:col-span-5 flex flex-col gap-space-lg">
+<!-- CARD 4: Status Kondisi & Kuantitas -->
+<div class="rounded-2xl bg-surface-container-low/75 backdrop-blur-2xl p-space-lg shadow-xl flex flex-col gap-space-lg">
+<div class="flex items-center gap-space-sm pb-space-xs">
+<span class="p-2 rounded-xl bg-tertiary-container/30 text-tertiary material-symbols-outlined text-[20px]">fact_check</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Status Fisik &amp; Kuantitas</h2>
+<p class="font-label-sm text-label-sm text-outline">Tentukan kelayakan operasional awal</p>
+</div>
+</div>
+<!-- Kondisi Fisik Segmented Cards -->
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface font-medium">Kondisi Fisik Barang</label>
+<div class="grid grid-cols-3 gap-2" id="condition-selector">
+<button class="condition-btn p-3 rounded-xl bg-tertiary-container/20 text-tertiary shadow-[0_0_12px_rgba(78,222,163,0.25)] flex flex-col items-center gap-1.5 transition-all text-center" onclick="selectCondition('optimal', this)" type="button">
+<span class="material-symbols-outlined text-[22px]">check_circle</span>
+<span class="font-label-sm text-label-sm font-semibold">Baik</span>
+<span class="text-[10px] opacity-80">Siap Digunakan</span>
+</button>
+<button class="condition-btn p-3 rounded-xl bg-surface-container-high/60 text-on-surface-variant flex flex-col items-center gap-1.5 transition-all text-center hover:bg-surface-container-highest" onclick="selectCondition('maintenance', this)" type="button">
+<span class="material-symbols-outlined text-[22px]">build</span>
+<span class="font-label-sm text-label-sm font-semibold">Perbaikan</span>
+<span class="text-[10px] opacity-80">Servis Ringan</span>
+</button>
+<button class="condition-btn p-3 rounded-xl bg-surface-container-high/60 text-on-surface-variant flex flex-col items-center gap-1.5 transition-all text-center hover:bg-surface-container-highest" onclick="selectCondition('damaged', this)" type="button">
+<span class="material-symbols-outlined text-[22px]">error</span>
+<span class="font-label-sm text-label-sm font-semibold">Rusak</span>
+<span class="text-[10px] opacity-80">Afkir / Gudang</span>
+</button>
+</div>
+</div>
+<!-- Kuantitas Stepper -->
+<div class="flex flex-col gap-2">
+<label class="font-label-md text-label-md text-on-surface font-medium">Jumlah Registrasi</label>
+<div class="flex items-center gap-3">
+<div class="flex items-center rounded-xl bg-surface-container-lowest/80 p-1 shadow-inner flex-1">
+<button class="w-9 h-9 rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface flex items-center justify-center transition-all active:scale-95" onclick="decrementQuantity()" type="button">
+<span class="material-symbols-outlined text-[18px]">remove</span>
+</button>
+<input class="w-full text-center bg-transparent text-on-surface font-headline-sm text-headline-sm font-bold focus:outline-none" id="quantity-input" min="1" oninput="updateCardPreview()" type="number" value="1">
+<button class="w-9 h-9 rounded-lg bg-surface-container-high hover:bg-surface-container-highest text-on-surface flex items-center justify-center transition-all active:scale-95" onclick="incrementQuantity()" type="button">
+<span class="material-symbols-outlined text-[18px]">add</span>
+</button>
+</div>
+<select class="w-28 px-3 py-2.5 rounded-xl bg-surface-container-lowest/80 text-on-surface font-body-md text-body-md focus:outline-none focus:ring-1 focus:ring-primary shadow-inner">
+<option selected="" value="Unit">Unit</option>
+<option value="Set">Set</option>
+<option value="Pcs">Pcs</option>
+<option value="Paket">Paket</option>
+</select>
+</div>
+</div>
+<!-- Kepemilikan & Garansi -->
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-space-md pt-space-xs">
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium">Kepemilikan</label>
+<select class="w-full px-3 py-2.5 rounded-xl bg-surface-container-lowest/80 text-on-surface font-body-md text-body-md focus:outline-none focus:ring-1 focus:ring-primary shadow-inner">
+<option selected="" value="Milik Sendiri">Milik Sendiri</option>
+<option value="Sewa Kontrak">Sewa / Kontrak</option>
+<option value="Bantuan Pemerintah">Bantuan Pemerintah</option>
+</select>
+</div>
+<div class="flex flex-col gap-1.5">
+<label class="font-label-md text-label-md text-on-surface font-medium">Garansi Hingga</label>
+<input class="w-full px-3 py-2.5 rounded-xl bg-surface-container-lowest/80 text-on-surface font-body-md text-body-md focus:outline-none focus:ring-1 focus:ring-primary shadow-inner" type="date" value="2027-02-18">
+</div>
+</div>
+</div>
+<!-- CARD 5: Dokumentasi Foto Aset -->
+<div class="rounded-2xl bg-surface-container-low/75 backdrop-blur-2xl p-space-lg shadow-xl flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-sm">
+<span class="p-2 rounded-xl bg-primary/10 text-primary material-symbols-outlined text-[20px]">add_a_photo</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Dokumentasi Visual</h2>
+<p class="font-label-sm text-label-sm text-outline">Unggah foto fisik sarpras tampak depan &amp; SN</p>
+</div>
+</div>
+</div>
+<!-- Dropzone Container -->
+<div class="relative p-6 rounded-2xl bg-surface-container-lowest/50 flex flex-col items-center justify-center text-center cursor-pointer hover:bg-surface-container-lowest/80 transition-all group">
+<div class="w-12 h-12 rounded-full bg-primary/10 flex items-center justify-center text-primary mb-2 shadow-[0_0_16px_rgba(77,142,255,0.25)] group-hover:scale-110 transition-transform">
+<span class="material-symbols-outlined text-[28px]">cloud_upload</span>
+</div>
+<p class="font-label-lg text-label-lg text-on-surface font-semibold">Tarik &amp; Letakkan file foto di sini</p>
+<p class="font-body-sm text-body-sm text-outline mt-0.5">Mendukung format JPG, PNG, WebP (Maks. 10MB per berkas)</p>
+<div class="mt-4 flex items-center gap-2">
+<span class="px-3 py-1.5 rounded-lg bg-surface-container-high text-primary font-label-sm text-label-sm flex items-center gap-1 shadow-sm">
+<span class="material-symbols-outlined text-[16px]">folder_open</span> Jelajahi Berkas
+            </span>
+<span class="px-3 py-1.5 rounded-lg bg-surface-container-high text-on-surface-variant font-label-sm text-label-sm flex items-center gap-1 shadow-sm hover:text-on-surface">
+<span class="material-symbols-outlined text-[16px]">photo_camera</span> Buka Kamera
+            </span>
+</div>
+</div>
+<!-- Thumbnail Previews (3 slots: Front, Back, Serial Barcode) -->
+<div class="grid grid-cols-3 gap-2.5 pt-2">
+<div class="relative aspect-square rounded-xl overflow-hidden bg-surface-container-high group">
+<img class="w-full h-full object-cover" data-alt="Clear modern photograph of a silver institutional laptop computer on a clean dark classroom desk with ambient neon blue backlight, ultra crisp product shot" src="https://lh3.googleusercontent.com/aida-public/AB6AXuB7sqXLnaj5h1aMQO5HbOKf7pkoMe1bUqHkZO5QIEks9XgrYtOEg4Fjkymo7ynCVZY11ptdcp9BXLUjRacYI4SKsfkPm5OwP5EmWs--h83CdpdZiJbYb8aTolEaVutI1XdUBvUEn6LKA8tGDrjsIw6Yn3UZ-KT_OOaePAPqcu72bV0Rg26ZuPIRbJUa85NUs0l6HSzNA3eaYY362V24C9ujfVVW523yHX_oGdT-xE1Ua0UnFqn5zWEO">
+<div class="absolute inset-0 bg-surface-container-lowest/60 opacity-0 group-hover:opacity-100 flex items-center justify-center gap-2 transition-opacity">
+<button class="p-1 rounded bg-error text-on-error" type="button"><span class="material-symbols-outlined text-[16px]">delete</span></button>
+</div>
+<span class="absolute bottom-1 left-1 px-1.5 py-0.5 rounded bg-surface/80 text-[9px] font-label-sm text-on-surface backdrop-blur-sm">Tampak Depan</span>
+</div>
+<div class="relative aspect-square rounded-xl overflow-hidden bg-surface-container-high group">
+<img class="w-full h-full object-cover" data-alt="Technical macro close-up of a laptop barcode serial number sticker LR-0992384 on the matte aluminum underside, sharp focus, professional laboratory lighting" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCzFP6DtyTMkXZ5Ct8ry_JZ1421QR7l9vQXWc3MROvWRtGgsEcykZoIv4FkhecIeuwaZbLDzuxvQeC-8_UqZ-lBSv6xCdWEVMQ13IkE4dCeMfiFwgURTbThFz7sFUN1PiDuyBOBf2wFTbjoGwzRN04NoZHU-YIk5RoVRe3oOOYNn6VnULlC6bw51wXOILjlxiFM1IpSn0rjuDV5q6TPaV4h4wa5vkZomQOYMt7gqgbBer-U8PTxSiY5">
+<div class="absolute inset-0 bg-surface-container-lowest/60 opacity-0 group-hover:opacity-100 flex items-center justify-center gap-2 transition-opacity">
+<button class="p-1 rounded bg-error text-on-error" type="button"><span class="material-symbols-outlined text-[16px]">delete</span></button>
+</div>
+<span class="absolute bottom-1 left-1 px-1.5 py-0.5 rounded bg-surface/80 text-[9px] font-label-sm text-on-surface backdrop-blur-sm">Stiker SN</span>
+</div>
+<div class="aspect-square rounded-xl bg-surface-container-lowest/60 flex flex-col items-center justify-center text-outline hover:text-primary transition-colors cursor-pointer">
+<span class="material-symbols-outlined text-[24px]">add</span>
+<span class="text-[10px] font-label-sm mt-1">Tambah Foto</span>
+</div>
+</div>
+</div>
+<!-- CARD 6: Kartu QR Code & Label Ringkasan Cepat -->
+<div class="rounded-2xl bg-surface-container-low/75 backdrop-blur-2xl p-space-lg shadow-xl flex flex-col gap-space-md">
+<div class="flex items-center justify-between pb-space-xs">
+<div class="flex items-center gap-space-sm">
+<span class="p-2 rounded-xl bg-primary/10 text-primary material-symbols-outlined text-[20px]">qr_code</span>
+<div>
+<h2 class="font-headline-sm text-headline-sm text-on-surface font-semibold">Label Barcode &amp; QR</h2>
+<p class="font-label-sm text-label-sm text-outline">Pratinjau label stiker fisik terstandarisasi</p>
+</div>
+</div>
+<button class="text-primary hover:underline text-[12px] font-label-md flex items-center gap-1" type="button">
+<span class="material-symbols-outlined text-[16px]">print</span> Format Cetak
+          </button>
+</div>
+<!-- Live Asset Tag Mockup (Bespoke Hardware Tag) -->
+<div class="p-4 rounded-xl bg-gradient-to-br from-surface-container-high/90 to-surface-container-lowest/90 backdrop-blur-md shadow-2xl relative overflow-hidden">
+<div class="absolute top-0 right-0 w-32 h-32 bg-primary/10 rounded-full blur-2xl pointer-events-none"></div>
+<div class="flex items-start justify-between gap-3 mb-3">
+<div class="flex items-center gap-2">
+<div class="w-6 h-6 rounded-md bg-primary-container flex items-center justify-center text-on-primary-container font-black text-[10px]">
+                AF
+              </div>
+<div>
+<p class="font-label-sm text-label-sm font-bold text-on-surface leading-tight">SMK Setia Gama</p>
+<p class="text-[9px] text-outline font-mono">ASSET INVENTORY TAG</p>
+</div>
+</div>
+<span class="px-2 py-0.5 rounded-full bg-tertiary-container/30 text-tertiary font-label-sm text-label-sm font-semibold text-[10px]" id="badge-preview-condition">
+              Kondisi: Baik
+            </span>
+</div>
+<div class="flex items-center gap-4 py-2 bg-surface-container-lowest/70 p-3 rounded-lg shadow-inner">
+<!-- Inline SVG QR Code Matrix -->
+<div class="w-16 h-16 bg-white p-1 rounded-md shadow-sm shrink-0 flex items-center justify-center">
+<svg class="w-full h-full text-slate-900 fill-current" viewBox="0 0 100 100">
+<rect height="30" rx="4" width="30" x="0" y="0"></rect>
+<rect fill="white" height="18" width="18" x="6" y="6"></rect>
+<rect height="10" width="10" x="10" y="10"></rect>
+<rect height="30" rx="4" width="30" x="70" y="0"></rect>
+<rect fill="white" height="18" width="18" x="76" y="6"></rect>
+<rect height="10" width="10" x="80" y="10"></rect>
+<rect height="30" rx="4" width="30" x="0" y="70"></rect>
+<rect fill="white" height="18" width="18" x="6" y="76"></rect>
+<rect height="10" width="10" x="10" y="80"></rect>
+<!-- Data noise patterns -->
+<rect height="8" width="8" x="40" y="10"></rect>
+<rect height="8" width="8" x="52" y="10"></rect>
+<rect height="6" width="20" x="40" y="24"></rect>
+<rect height="8" width="16" x="10" y="40"></rect>
+<rect height="14" width="14" x="36" y="40"></rect>
+<rect height="16" width="8" x="56" y="44"></rect>
+<rect height="8" width="16" x="74" y="38"></rect>
+<rect height="12" width="12" x="40" y="72"></rect>
+<rect height="6" width="16" x="60" y="74"></rect>
+<rect height="14" width="14" x="80" y="64"></rect>
+<rect height="10" width="10" x="84" y="84"></rect>
+</svg>
+</div>
+<div class="flex flex-col min-w-0">
+<span class="font-mono text-primary font-bold text-label-md tracking-wider" id="preview-code">AST-ELK-2025-001</span>
+<span class="font-label-md text-label-md text-on-surface font-semibold truncate" id="preview-name">Laptop Lenovo ThinkBook 14 G6</span>
+<span class="font-body-sm text-body-sm text-outline truncate" id="preview-loc">Lab Komputer 1 (Gd. B Lt. 2)</span>
+<span class="text-[10px] text-tertiary font-mono mt-0.5">STATUS: AKTIF TERVERIFIKASI</span>
+</div>
+</div>
+<div class="mt-2.5 flex items-center justify-between text-[10px] text-outline">
+<span class="">Dilarang melepas label tanpa izin bagian Sarpras</span>
+<span class="font-mono">SN: LR-0992384-TB24</span>
+</div>
+</div>
+</div>
+</div>
+</form>
+<!-- Sticky Bottom Actions Bar -->
+<div class="fixed bottom-0 left-64 right-0 z-30 bg-surface-container-lowest/85 backdrop-blur-2xl shadow-[0_-8px_32px_rgba(0,0,0,0.5)] px-margin py-3.5 flex flex-wrap items-center justify-between gap-space-md">
+<div class="flex items-center gap-space-sm text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-tertiary">cloud_done</span>
+<span class="font-body-sm text-body-sm">
+        Draf tersimpan otomatis <span class="text-on-surface font-medium">2 menit yang lalu</span>
+</span>
+<span class="text-outline text-body-sm hidden sm:inline">â€¢</span>
+<span class="text-[11px] text-outline font-mono hidden sm:inline">SHA256: 8f4b..11a9</span>
+</div>
+<div class="flex items-center gap-3">
+<button class="px-space-md py-2.5 rounded-xl bg-surface-container-high/60 hover:bg-surface-container-highest text-on-surface font-label-md text-label-md transition-all" onclick="window.history.back()" type="button">
+        Batal
+      </button>
+<button class="px-space-md py-2.5 rounded-xl bg-surface-container-highest/80 hover:bg-surface-bright text-primary font-label-md text-label-md shadow-sm transition-all flex items-center gap-1.5" onclick="showSaveToast('Draf aset berhasil disimpan')" type="button">
+<span class="material-symbols-outlined text-[18px]">bookmark</span>
+<span class="">Simpan Draf</span>
+</button>
+<button class="px-space-lg py-2.5 rounded-xl bg-gradient-to-r from-primary-container via-primary-container to-secondary-container text-white font-label-md text-label-md font-semibold shadow-[0_0_24px_rgba(77,142,255,0.45)] hover:shadow-[0_0_32px_rgba(77,142,255,0.7)] transition-all flex items-center gap-2 active:scale-95" onclick="submitNewAsset()" type="button">
+<span class="material-symbols-outlined text-[18px]">check_circle</span>
+<span class="">Simpan Aset Baru</span>
+</button>
+</div>
+</div>
+<!-- Micro Interaction Toast Notification -->
+<div class="fixed top-20 right-8 z-50 transform translate-y-[-150%] opacity-0 transition-all duration-300 pointer-events-none" id="toast-notification">
+<div class="px-4 py-3 rounded-xl bg-surface-container-highest/95 backdrop-blur-2xl shadow-2xl text-on-surface flex items-center gap-3">
+<div class="w-7 h-7 rounded-full bg-tertiary/20 flex items-center justify-center text-tertiary">
+<span class="material-symbols-outlined text-[18px]">done</span>
+</div>
+<div>
+<p class="font-label-md text-label-md font-semibold text-on-surface" id="toast-title">Aset Berhasil Didaftarkan</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant" id="toast-desc">Data telah dicatat ke ledger inventaris sekolah.</p>
+</div>
+</div>
+</div>
+<!-- Interactive Logic Script -->
+<script>
+    function generateNewAssetCode() {
+      const year = new Date().getFullYear();
+      const randSeq = String(Math.floor(Math.random() * 900) + 100);
+      const catSelect = document.getElementById('asset-category-select');
+      let catCode = 'ELK';
+      
+      if (catSelect.value.includes('Jaringan')) catCode = 'NET';
+      else if (catSelect.value.includes('Audio')) catCode = 'AUD';
+      else if (catSelect.value.includes('AC')) catCode = 'TAC';
+      else if (catSelect.value.includes('Cetak')) catCode = 'PRN';
+      else if (catSelect.value.includes('Furnitur')) catCode = 'FRN';
+      else if (catSelect.value.includes('Praktik')) catCode = 'VOK';
+
+      const newCode = `AST-${catCode}-${year}-${randSeq}`;
+      const input = document.getElementById('asset-code-input');
+      input.value = newCode;
+      
+      // Flash highlight
+      input.classList.add('ring-2', 'ring-primary');
+      setTimeout(() => input.classList.remove('ring-2', 'ring-primary'), 600);
+
+      updateCardPreview();
+      showSaveToast(`Kode registrasi diperbarui: ${newCode}`);
+    }
+
+    function selectCondition(type, btn) {
+      const buttons = document.querySelectorAll('.condition-btn');
+      buttons.forEach(b => {
+        b.className = 'condition-btn p-3 rounded-xl bg-surface-container-high/60 text-on-surface-variant flex flex-col items-center gap-1.5 transition-all text-center hover:bg-surface-container-highest';
+      });
+
+      const badge = document.getElementById('badge-preview-condition');
+      if (type === 'optimal') {
+        btn.className = 'condition-btn p-3 rounded-xl bg-tertiary-container/20 text-tertiary shadow-[0_0_12px_rgba(78,222,163,0.25)] flex flex-col items-center gap-1.5 transition-all text-center';
+        badge.className = 'px-2 py-0.5 rounded-full bg-tertiary-container/30 text-tertiary font-label-sm text-label-sm font-semibold text-[10px]';
+        badge.innerText = 'Kondisi: Baik';
+      } else if (type === 'maintenance') {
+        btn.className = 'condition-btn p-3 rounded-xl bg-secondary-container/30 text-secondary shadow-[0_0_12px_rgba(208,188,255,0.25)] flex flex-col items-center gap-1.5 transition-all text-center';
+        badge.className = 'px-2 py-0.5 rounded-full bg-secondary-container/40 text-secondary font-label-sm text-label-sm font-semibold text-[10px]';
+        badge.innerText = 'Kondisi: Perbaikan';
+      } else if (type === 'damaged') {
+        btn.className = 'condition-btn p-3 rounded-xl bg-error-container/30 text-error shadow-[0_0_12px_rgba(255,180,171,0.25)] flex flex-col items-center gap-1.5 transition-all text-center';
+        badge.className = 'px-2 py-0.5 rounded-full bg-error-container/40 text-error font-label-sm text-label-sm font-semibold text-[10px]';
+        badge.innerText = 'Kondisi: Rusak';
+      }
+    }
+
+    function incrementQuantity() {
+      const qty = document.getElementById('quantity-input');
+      qty.value = parseInt(qty.value || 0) + 1;
+      updateCardPreview();
+    }
+
+    function decrementQuantity() {
+      const qty = document.getElementById('quantity-input');
+      if (parseInt(qty.value || 0) > 1) {
+        qty.value = parseInt(qty.value) - 1;
+        updateCardPreview();
+      }
+    }
+
+    function updateCardPreview() {
+      const name = document.getElementById('asset-name-input').value || 'Nama Aset Belum Diisi';
+      const code = document.getElementById('asset-code-input').value || 'AST-XXX-000';
+      const loc = document.getElementById('asset-location-select').value;
+
+      document.getElementById('preview-name').innerText = name;
+      document.getElementById('preview-code').innerText = code;
+      document.getElementById('preview-loc').innerText = loc;
+    }
+
+    function showSaveToast(message) {
+      const toast = document.getElementById('toast-notification');
+      document.getElementById('toast-desc').innerText = message;
+      toast.classList.remove('translate-y-[-150%]', 'opacity-0');
+      toast.classList.add('translate-y-0', 'opacity-100');
+
+      setTimeout(() => {
+        toast.classList.add('translate-y-[-150%]', 'opacity-0');
+        toast.classList.remove('translate-y-0', 'opacity-100');
+      }, 3500);
+    }
+
+    function submitNewAsset() {
+      const name = document.getElementById('asset-name-input').value;
+      const code = document.getElementById('asset-code-input').value;
+      showSaveToast(`Berhasil mendaftarkan ${name} (${code})`);
+      setTimeout(() => {
+        window.location.hash = '#data-aset';
+      }, 1800);
+    }
+  </script>
+</div></main></div>
+
+</body></html>
+
